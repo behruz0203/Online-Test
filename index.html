@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML, CSS va JavaScript bo'yicha online test platformasi">
+  <title>Online Test System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Online Test bosh sahifa">
+      <span class="brand-icon">✓</span>
+      <span>Online<span class="brand-accent">Test</span></span>
+    </a>
+    <span class="header-caption">Bilimingizni sinab ko'ring</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">BILIMINGIZNI TEKSHIRING</p>
+      <h1>Bilimingizni <span>sinovdan</span> o'tkazing</h1>
+      <p class="hero-text">Fan tanlang, testni boshlang va natijangizni darhol bilib oling.</p>
+    </section>
+
+    <section id="start-screen" class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BOSHLASH</p>
+          <h2>Testga tayyormisiz?</h2>
+        </div>
+        <span class="heading-icon">✎</span>
+      </div>
+
+      <label for="username">Ismingiz</label>
+      <input id="username" type="text" maxlength="40" placeholder="Ismingizni kiriting" autocomplete="name">
+
+      <label for="category">Test fanini tanlang</label>
+      <select id="category">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+      </select>
+
+      <div class="test-details">
+        <span>● 5 ta savol</span>
+        <span>◷ 60 soniya</span>
+        <span>★ Natija darhol</span>
+      </div>
+      <p id="error" class="error" role="alert"></p>
+      <button id="start-btn" class="primary-btn" type="button">Testni boshlash <span>→</span></button>
+    </section>
+
+    <section id="quiz-screen" class="panel hidden" aria-live="polite">
+      <div class="quiz-topline">
+        <span id="question-number" class="question-count">Savol 1 / 5</span>
+        <span class="timer-pill">◷ <strong id="timer">60</strong> soniya</span>
+      </div>
+      <div class="progress-track"><div id="progress-bar" class="progress-fill"></div></div>
+      <h2 id="question" class="question-title"></h2>
+      <div id="answers" class="answers"></div>
+      <button id="next-btn" class="primary-btn" type="button" disabled>Keyingi savol <span>→</span></button>
+    </section>
+
+    <section id="result-screen" class="panel hidden" aria-live="polite">
+      <div class="result-symbol">✓</div>
+      <p class="eyebrow">TEST YAKUNLANDI</p>
+      <h2>Ajoyib, <span id="result-name"></span>!</h2>
+      <div id="score" class="score"></div>
+      <p id="percentage" class="result-percent"></p>
+      <p id="message" class="result-message"></p>
+      <button id="restart-btn" class="primary-btn" type="button">Yana test ishlash <span>↻</span></button>
+    </section>
+
+    <section class="panel history-panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">NATIJALAR</p>
+          <h2>Testlar tarixi</h2>
+        </div>
+        <span class="heading-icon">▤</span>
+      </div>
+      <div id="history-list" class="history-list">
+        <p class="empty-state">Hozircha natijalar mavjud emas.</p>
+      </div>
+      <button id="clear-history" class="text-btn" type="button">Tarixni tozalash</button>
+    </section>
+  </main>
+
+  <footer>© 2026 Online Test System · HTML, CSS va JavaScript yordamida yaratildi</footer>
+</body>
+</html>
